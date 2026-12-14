@@ -40,6 +40,7 @@ export default {
     { id: "moonshotai/Kimi-K2.7-Code-Highspeed", name: "Kimi K2.7 Code HighSpeed" },
     { id: "moonshotai/Kimi-K2.6", name: "Kimi K2.6" },
     { id: "moonshotai/Kimi-K2.5", name: "Kimi K2.5" },
+    { id: "zai-org/GLM-5.4", name: "GLM 5.4" },
     { id: "zai-org/GLM-5.2", name: "GLM 5.2" },
     { id: "zai-org/GLM-5.2-Fast", name: "GLM 5.2 Fast" },
     { id: "zai-org/GLM-5.1", name: "GLM 5.1" },
@@ -56,6 +57,8 @@ export default {
     { id: "stepfun/Step-3.7-Flash", name: "Step 3.7 Flash" },
     { id: "stepfun/Step-3.5-Flash", name: "Step 3.5 Flash" },
     { id: "nvidia/nemotron-3-ultra-550b-a55b", name: "Nemotron 3 Ultra" },
+    { id: "google/gemini-4-carbon", name: "Gemini 4 Carbon" },
+    { id: "claude-fable-5-2", name: "Claude Fable 5.2" },
   ],
   passthroughModels: true,
   features: {
